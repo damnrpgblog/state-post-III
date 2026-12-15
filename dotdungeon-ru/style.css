@@ -1,0 +1,184 @@
+/* .dungeon — русское издание. Оформление: компьютерная документация / man-страницы */
+
+@page main {
+  size: A5;
+  margin: 1.35cm 1.1cm 1.35cm 1.1cm;
+  @top-left {
+    content: ".dungeon // руководство · рус. изд.";
+    font-family: "Mono"; font-size: 6.2pt; color: #555555;
+  }
+  @top-right {
+    content: string(section);
+    font-family: "Mono"; font-weight: bold; font-size: 6.2pt; color: #111111;
+  }
+  @bottom-left {
+    content: "стр. " counter(page) " / " counter(pages);
+    font-family: "Mono"; font-size: 6.2pt; color: #555555;
+  }
+  @bottom-right {
+    content: ".dungeon@annwn:~$ _";
+    font-family: "Mono"; font-size: 6.2pt; color: #555555;
+  }
+}
+
+@page cover {
+  size: A5;
+  margin: 0.85cm 0.85cm 0.85cm 0.85cm;
+  @top-left { content: ""; }
+  @top-right { content: ""; }
+  @bottom-left { content: ""; }
+  @bottom-right { content: ""; }
+}
+
+@font-face { font-family: "Mono"; src: url("fonts/DejaVuSansMono.ttf"); }
+@font-face { font-family: "Mono"; font-weight: bold; src: url("fonts/DejaVuSansMono-Bold.ttf"); }
+@font-face { font-family: "Sans"; src: url("fonts/DejaVuSans.ttf"); }
+@font-face { font-family: "Sans"; font-weight: bold; src: url("fonts/DejaVuSans-Bold.ttf"); }
+
+body {
+  font-family: "Sans";
+  font-size: 8.6pt;
+  line-height: 1.33;
+  color: #111111;
+  word-wrap: break-word;
+}
+
+p { margin: 0 0 4pt 0; text-align: left; }
+b, strong { font-weight: bold; }
+i, em { color: #333333; }
+a { color: #111111; text-decoration: none; }
+
+/* ---------- Заголовки ---------- */
+h1 {
+  font-family: "Mono"; font-weight: bold; font-size: 15pt; line-height: 1.12;
+  background-color: #111111; color: #ffffff;
+  padding: 7pt 8pt 6pt 8pt; margin: 0 0 8pt 0;
+  string-set: section content();
+  -pdf-outline: true; -pdf-outline-level: 0; -pdf-outline-open: true;
+  -pdf-keep-with-next: true;
+}
+h2 {
+  font-family: "Mono"; font-weight: bold; font-size: 10.2pt;
+  color: #111111; margin: 10pt 0 4pt 0; padding: 0 0 2pt 0;
+  border-bottom: 1.4pt solid #111111;
+  -pdf-outline: false;
+  -pdf-keep-with-next: true;
+}
+h3 {
+  font-family: "Mono"; font-weight: bold; font-size: 8.8pt;
+  color: #111111; margin: 7pt 0 2pt 0;
+  -pdf-outline: false;
+  -pdf-keep-with-next: true;
+}
+h4 { font-family: "Mono"; font-weight: bold; font-size: 8pt; margin: 5pt 0 1pt 0; -pdf-outline: false; }
+
+/* ---------- Служебные метки ---------- */
+.tag { font-family: "Mono"; font-weight: bold; font-size: 6.6pt; background-color: #111111; color: #ffffff; padding: 0.5pt 3pt; }
+.mono { font-family: "Mono"; }
+.dim { color: #555555; }
+.small { font-size: 7.4pt; }
+.center { text-align: center; }
+.right { text-align: right; }
+.nowrap { white-space: nowrap; }
+
+/* ---------- Окна ---------- */
+.win { border: 1pt solid #111111; margin: 0 0 6pt 0; padding: 0; }
+.win .bar {
+  background-color: #111111; color: #ffffff;
+  font-family: "Mono"; font-weight: bold; font-size: 7pt;
+  padding: 2pt 4pt 2pt 4pt;
+}
+.win .body { padding: 4pt 5pt 4pt 5pt; }
+.win.statwin { page-break-inside: avoid; }
+.win .body table.stat { margin-bottom: 4pt; }
+.win .body table.stat:last-child { margin-bottom: 0; }
+.win .body p:last-child { margin-bottom: 0; }
+
+/* ---------- Примечания, код, терминал ---------- */
+.note {
+  border-left: 2.4pt solid #111111; background-color: #f1f1f1;
+  padding: 3pt 5pt; margin: 0 0 6pt 0; page-break-inside: avoid;
+}
+.note .lbl { font-family: "Mono"; font-weight: bold; font-size: 6.6pt; color: #111111; }
+.code {
+  font-family: "Mono"; font-size: 7.2pt; background-color: #111111; color: #ffffff;
+  padding: 4pt 5pt; margin: 0 0 6pt 0; line-height: 1.38; page-break-inside: avoid;
+}
+.term {
+  font-family: "Mono"; font-size: 7.4pt; border: 0.7pt solid #111111;
+  padding: 4pt 5pt; margin: 0 0 6pt 0; line-height: 1.42;
+}
+.term .p { color: #555555; }
+.term .o { color: #111111; }
+
+/* ---------- Таблицы ---------- */
+table.t { width: 100%; margin: 0 0 6pt 0; border: 0.8pt solid #111111; }
+table.t th {
+  background-color: #111111; color: #ffffff; line-height: 1.05;
+  font-family: "Mono"; font-weight: bold; font-size: 6.9pt;
+  padding: 2pt 3pt; text-align: left;
+}
+table.t td { padding: 1.7pt 3pt; font-size: 7.8pt; border: 0.4pt solid #bbbbbb; vertical-align: top; word-wrap: break-word; text-align: left; }
+table.t tr.alt td { background-color: #eeeeee; }
+table.t td.num { font-family: "Mono"; font-weight: bold; font-size: 7.3pt; }
+table.t td.c { text-align: center; }
+table.t td.b { font-family: "Mono"; font-weight: bold; font-size: 7.3pt; }
+table.t.compact td { padding: 1pt 3pt; font-size: 7.2pt; }
+table.t.compact th { font-size: 6.5pt; padding: 1.4pt 3pt; }
+table.t.mid th { font-family: "Mono"; }
+table.t.dense td { padding: 0.2pt 2pt; font-size: 6.6pt; line-height: 1.0; }
+table.t.dense th { font-size: 6.2pt; padding: 1pt 2pt; }
+
+/* «Две колонки» без рамок */
+table.cols { width: 100%; margin: 0; }
+table.cols td { vertical-align: top; padding: 0; }
+table.cols td.gap { width: 0.35cm; }
+
+/* ---------- Стат-блок существа ---------- */
+table.stat { width: 100%; margin: 0 0 6pt 0; border: 1pt solid #111111; }
+table.stat th {
+  background-color: #111111; color: #ffffff;
+  font-family: "Mono"; font-weight: bold; font-size: 7.4pt;
+  padding: 2pt 4pt; text-align: left;
+}
+table.stat th .cnt { font-family: "Mono"; font-weight: bold; font-size: 7.4pt; background-color: #ffffff; color: #111111; padding: 0 3pt; }
+table.stat td { padding: 1.4pt 4pt; font-size: 7.6pt; border-top: 0.4pt solid #999999; }
+table.stat td.k { width: 27%; font-family: "Mono"; font-weight: bold; font-size: 6.8pt; background-color: #eeeeee; }
+table.stat td.v { font-family: "Mono"; font-size: 7.3pt; }
+table.stat td.sp { padding: 1.4pt 4pt; font-size: 7.6pt; border-top: 0.6pt solid #111111; }
+table.stat td.sp b { font-family: "Mono"; font-size: 7pt; }
+
+/* Существа в две колонки */
+table.pair { width: 100%; }
+table.pair td { vertical-align: top; padding: 0; width: 50%; }
+table.pair td.l { padding-right: 0.16cm; }
+table.pair td.r { padding-left: 0.16cm; }
+
+/* ---------- Иллюстрации ---------- */
+.fig { margin: 0 0 6pt 0; text-align: center; page-break-inside: avoid; }
+.fig .cap { font-family: "Mono"; font-size: 6.4pt; color: #555555; margin-top: 1pt; text-align: center; }
+.fig-r { text-align: right; }
+
+/* ---------- Титул ---------- */
+.title-cover { text-align: center; margin: 0; }
+.title-cover table { text-align: left; }
+.title-cover table th { text-align: left; }
+.title-big { font-family: "Mono"; font-weight: bold; font-size: 30pt; color: #111111; }
+.title-sub { font-family: "Mono"; font-size: 8.6pt; color: #333333; }
+.rule { border-top: 1.4pt solid #111111; margin: 6pt 0 6pt 0; }
+.rule-thin { border-top: 0.5pt solid #999999; margin: 4pt 0; }
+.man-head { font-family: "Mono"; font-weight: bold; font-size: 7.4pt; color: #111111; border-bottom: 1.2pt solid #111111; padding-bottom: 2pt; margin-bottom: 6pt; }
+.man-foot { font-family: "Mono"; font-size: 6.4pt; color: #555555; border-top: 0.6pt solid #111111; padding-top: 2pt; margin-top: 6pt; }
+
+/* ---------- Оглавление ---------- */
+.toc-title { font-family: "Mono"; font-weight: bold; font-size: 12pt; background-color: #111111; color: #ffffff; padding: 4pt 6pt; margin: 0 0 4pt 0; }
+.pdftoclevel0 { font-family: "Mono"; font-weight: bold; font-size: 8.2pt; color: #111111; margin-top: 4pt; }
+.pdftoclevel1 { font-family: "Sans"; font-size: 7.8pt; color: #333333; }
+
+/* ---------- Прочее ---------- */
+.pagebreak { page-break-before: always; }
+.bul { margin: 0 0 2.5pt 0; padding-left: 9pt; }
+.bul .m { font-family: "Mono"; font-weight: bold; color: #111111; }
+.smallcaps { font-family: "Mono"; font-weight: bold; font-size: 7.4pt; }
+.sep { font-family: "Mono"; font-size: 7pt; color: #777777; text-align: center; margin: 4pt 0; }
+.sig { font-family: "Mono"; font-size: 7pt; color: #333333; }
