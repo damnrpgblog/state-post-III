@@ -1,0 +1,609 @@
+<!-- ====================== MOBS ====================== -->
+<div class="pagebreak"></div>
+<h1>MOBS // БЕСТИАРИЙ</h1>
+<p>Собрание мобов и шаблонов PUG из этой книги, а также процедуры случайных встреч.</p>
+
+<h2>СТАТЫ</h2>
+<table class="t compact">
+<tr><th style="width:22%;">ПОЛЕ</th><th>ЧТО ЗНАЧИТ</th></tr>
+<tr><td class="b">КОЛИЧЕСТВО</td><td>Число рядом с именем монстра — сколько их появляется при встрече.</td></tr>
+<tr class="alt"><td class="b">КОСТИ</td><td>Монстры — это их кости. Некоторые состоят из одной кости, другие из нескольких. Когда первая кость побеждена в состязании, она убирается. Когда у монстра кончились кости — он мёртв. Нотация важна: «2d10» значит, что две d10 бросаются вместе и складываются в каждом состязании. «d10x2» значит, что у монстра две отдельные d10, которые нужно победить.</td></tr>
+<tr><td class="b">БОНУС</td><td>Число, которое монстр прибавляет ко всем своим броскам.</td></tr>
+<tr class="alt"><td class="b">ИНИЦИАТИВА</td><td>Число, которое PC должны побить в начале стычки, чтобы действовать раньше монстра.</td></tr>
+<tr><td class="b">МОРАЛЬ</td><td>Число, которое монстр пытается превысить при проверке морали.</td></tr>
+<tr class="alt"><td class="b">BYTES</td><td>Сколько Bytes нужно PC, чтобы увидеть этого монстра или NPC. «--» значит, что он видим всегда.</td></tr>
+<tr><td class="b">ИММУНИТЕТ / СЛАБОСТЬ</td><td>Типы урона, к которым монстр невосприимчив или уязвим.</td></tr>
+<tr class="alt"><td class="b">ОСОБОЕ</td><td>Уникальные способности и трюки.</td></tr>
+<tr><td class="b">ДРОП</td><td>Уникальные трофеи. Если их нет («Стандарт»), бросай RNG по универсальной таблице дропа.</td></tr>
+</table>
+
+<h2>НОТАЦИЯ КОСТЕЙ</h2>
+<p>Пример на d6 объясняет нотацию стат-блоков:</p>
+<table class="t compact">
+<tr><th style="width:18%;">ЗАПИСЬ</th><th>ЗНАЧЕНИЕ</th></tr>
+<tr><td class="num">2d6</td><td>Моб бросает две d6 и складывает их в каждой атаке.</td></tr>
+<tr class="alt"><td class="num">d6x2</td><td>Моб бросает одну d6 в каждом состязании, но когда первая кость побеждена, её место занимает вторая.</td></tr>
+<tr><td class="num">d6, d8</td><td>Моб бросает d6, пока эта кость не побеждена, а затем бросает d8.</td></tr>
+<tr class="alt"><td class="num">d6/</td><td>Кость раскалывается и становится меньше при поражении. Размер кости всегда идёт по цепочке: d20, d12, d10, d8, d6, d4. Кость перед «/» — стартовая; дальше кость только уменьшается.</td></tr>
+</table>
+
+<h2>УНИВЕРСАЛЬНЫЙ ДРОП (RNG)</h2>
+<table class="t compact">
+<tr><th style="width:16%;">RNG</th><th>ДРОП</th></tr>
+<tr><td class="num">1–4</td><td>1 Byte</td></tr>
+<tr class="alt"><td class="num">5–6</td><td>d4 Bytes</td></tr>
+<tr><td class="num">7–8</td><td>1 ресурс</td></tr>
+<tr class="alt"><td class="num">9–10</td><td>1 материал</td></tr>
+<tr><td class="num">11–12</td><td>d6 Bytes</td></tr>
+<tr class="alt"><td class="num">13–15</td><td>d4 ресурса</td></tr>
+<tr><td class="num">16–19</td><td>d4 материала</td></tr>
+<tr class="alt"><td class="num">20+</td><td>Набор фольги</td></tr>
+</table>
+
+<h2>КАК МОНСТРЫ АТАКУЮТ?</h2>
+<p>Когда монстры выигрывают состязания, они наносят урон напрямую по Sync группы. Когда инициатива доходит до монстра, брось одну кость за каждый тип монстров (даже если гоблинов 10, бросай одну кость на всех) и нанеси столько урона по Sync. Этот урон можно смягчить Защитой и щитами.</p>
+
+<h2>ТРЮКИ</h2>
+<p>Когда монстры выигрывают состязания, они могут вместо урона выполнить трюк: схватить или обезоружить игрока. Уникальные трюки описаны в стат-блоках.</p>
+
+<!-- ====================== СТАТ-БЛОКИ 1 ====================== -->
+<div class="pagebreak"></div>
+<h1>MOBS // СУЩЕСТВА</h1>
+
+<div class="win statwin">
+<div class="bar">МАНТИКОРА &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">МАНТИКОРА <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">2d10, 2d8, 2d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">12</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Солнечный, теневой</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Подавление</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">8</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Охотники на магов, ученики заклинателей и химерические твари. Тигриные когти и тело, змея вместо хвоста, воронья голова с клювом.</p>
+<p class="small"><b>Подавление</b> — в свой ход мантикора бросает все оставшиеся кости и наносит этот урон по Sync.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">АРЬЯ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">АРЬЯ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">3d6x5</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">20</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Солнечный, теневой, неоновый</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Покров Арьи</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">20</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Плащ Арьи</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Королева Водов. Гаргантюанская лисица, беседующая с всевидящими детьми (палимами) через скрытые строки кода. Найдёшь её — отвесь поклон и предложи что-нибудь ценное. Она укажет, куда идти.</p>
+<p class="small"><b>Покров Арьи</b> — в свою инициативу Арьа затягивает одного игрока в туманную арену один на один. Он выходит оттуда в начале следующего хода Арьи, если она выберет новую жертву.</p>
+<p class="small"><b>Плащ Арьи</b> — легендарный предмет. Владелец получает +5 к броскам Лора, если одет в зелёное IRL.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ЛУЧИ-ВЛАДЫКИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ЛУЧИ-ВЛАДЫКИ <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d12</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">6</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Неоновый</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Теневой, солнечный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Статус-луч</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">6</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Парящие глаза Аннуин, взбудораженные в своей отключённой жизни.</p>
+<p class="small"><b>Статус-луч</b> — в начале хода Луча-владыки игрок-цель получает случайный статус. Статусы складываются при повторных попаданиях.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ЧЁРНЫЕ ГОНЧИЕ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ЧЁРНЫЕ ГОНЧИЕ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">4d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">20</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Магия, теневой</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Утопление</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">1</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Приглашение в замок</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Призрачные гончие Утонувшего короля. Полигональные анубисовы псы; вокруг шеи у каждого — массив парящих сфер, означающих число съеденных аватаров.</p>
+<p class="small"><b>Утопление</b> — игрок схвачен гончей и считается тонущим.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">МОЗГОЧЕРВЬ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">МОЗГОЧЕРВЬ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">2d10, d10x5</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">6</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Кровотечение</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">8</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Спутанные шнуры мозга, извивающиеся вокруг добычи, чтобы проглотить её целиком.</p>
+<p class="small"><b>Кровотечение</b> — цель получает статус «Кровотечение».</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ЗВЕРОЛИКИЕ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ЗВЕРОЛИКИЕ <span class="cnt">2</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d12x5</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">5</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Колющий</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Копирование</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">4</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Отделённые кисти, у каждой по восемь пальцев. Ходят парами и сообща разрывают аватаров на части.</p>
+<p class="small"><b>Копирование</b> — следующая атака звероликого наносит тот же тип урона, что был нанесён им последним.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">КОНСТРУКТЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">КОНСТРУКТЫ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">2d8</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">6</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Пересборка</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">4</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">d10 материалов</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Многогранные бирюльки, столкнувшиеся, слипшиеся и сросшиеся вместе. Постоянно разрушают и достраивают друг друга.</p>
+<p class="small"><b>Пересборка</b> — в начале хода конструкт может пристроить к себе останки товарищей. Побеждённые кости возвращаются по одной за ход.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ДРАКОНЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ДРАКОНЫ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">3d6x4, 2d6x2, d20</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">6</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">20</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Колющий, режущий, дробящий</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный, неоновый</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Оружие дыхания</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">2</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Драконий материал</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Дети Аннуин, вырывающиеся из её тела и захватывающие гекс своего рождения. Стилизованы под восточных драконов.</p>
+<p class="small"><b>Оружие дыхания</b> — в конце раунда дракон выдыхает огонь на поле боя: все делают состязание против его текущих костей.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">СНОВИДЕЦ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">СНОВИДЕЦ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d20x2</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">12</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Неоновый</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Сон</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">4</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Банка снов</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Спящие гиганты с головами-яйцами, треснувшими и раскрытыми, являющими пустоту внутри.</p>
+<p class="small"><b>Сон</b> — в конце каждого раунда из головы Сновидца вылезает всё больше Медуз сновидений: сначала одна, потом две, потом три и так далее.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ДРЕГГИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ДРЕГГИ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d10</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">1</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">12</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Перегруз</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">12</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Пернатые велоцирапторы, быстро бегающие по любой местности и охотящиеся на одиночек стаями.</p>
+<p class="small"><b>Перегруз</b> — каждый дрегг в свой ход бросает кость и наносит этот урон напрямую по Sync.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ГИГАНТСКИЕ ЛЕТУЧИЕ МЫШИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ГИГАНТСКИЕ ЛЕТУЧИЕ МЫШИ <span class="cnt">d8</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d8</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">10</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Полёт</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">6</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Огромные меховые звери с перепончатыми крыльями и человеческими конечностями. Вооружены пулемётами.</p>
+<p class="small"><b>Полёт</b> — парят над полем боя, всегда держась на дистанции от наземных противников.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ГОБЛИНЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ГОБЛИНЫ <span class="cnt">2d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d4</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">4</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Хапать</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">6</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Мелкие твари. Пакостники. Подлые приятели.</p>
+<p class="small"><b>Хапать</b> — гоблины откажутся от урона, чтобы схватить, связать и уволочь игрока к ближайшему дракону.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">МЕДУЗЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">МЕДУЗА СНОВИДЕНИЙ <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d8/</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">10</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Магия, огнестрельный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Неоновый</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">--</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">2</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Материал снов</td></tr>
+</table>
+<table class="stat">
+<tr><th colspan="2">НЕОНОВАЯ МЕДУЗА <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d12/</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">8</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Неоновый, огнестрельный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Город</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">4</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">d4 ячейки</td></tr>
+</table>
+<table class="stat">
+<tr><th colspan="2">ТЕНЕВАЯ МЕДУЗА <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d8/</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">5</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Теневой, огнестрельный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Солнечный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Тьма</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">4</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Теневая фольга</td></tr>
+</table>
+<p class="small" style="margin-top:2pt;"><b>Город</b> — неоновые медузы получают +1 против тех, кто живёт в больших городах. <b>Тьма</b> — теневые медузы получают +1, когда солнце село.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">СОЛНЕЧНАЯ МЕДУЗА &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">СОЛНЕЧНАЯ МЕДУЗА <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d6/</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">1</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">4</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Солнечный, огнестрельный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Теневой</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Солнечный свет</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">4</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Солнечная фольга</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Желатиновые комки. Слизи и тому подобное. У каждой своя стихийная привязка. При атаке раскалываются вниз по цепочке костей.</p>
+<p class="small"><b>Солнечный свет</b> — солнечные медузы получают +1, пока солнце в небе.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ПАЛИМ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ПАЛИМ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d4</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">2</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Благословение</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">20</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Жетон духа</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Лесные зверьки. Дети леса. Выглядят умилительно-одурелыми, неуклюже ковыляют и кувыркаются.</p>
+<p class="small"><b>Благословение</b> — если ты к ним добр, они дадут d10, которую можно добавить к любому состязанию.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ПРИНЦЕССА &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ПРИНЦЕССА <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">2d12x3</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">6</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Рыцарь-рыцарюшка</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">12</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">6d10 Bytes</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Странная парящая особа в духе Алисы в Стране чудес. Вечно крутит зонтик и без остановки хихикает.</p>
+<p class="small"><b>Рыцарь-рыцарюшка</b> — в начале хода призывает рыцаря (d12) для своей защиты.</p>
+</div>
+</div>
+<!-- ====================== СТАТ-БЛОКИ 2 ====================== -->
+<div class="pagebreak"></div>
+<h1>MOBS // СУЩЕСТВА (ПРОДОЛЖЕНИЕ)</h1>
+
+<div class="win statwin">
+<div class="bar">PUG (ШАБЛОН) &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">PUG <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">3d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">8</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Случайный тип урона</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Случайный тип урона</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Аспект</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">8</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Players Unknown. Другие люди, играющие в эту игру вместе с тобой. Брось по таблицам PUG, чтобы узнать, кто они. Дай им аспект.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">МОДЕРАТОР &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">МОДЕРАТОР <span class="cnt">2</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">4d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">6</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">20</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Всё</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Модератор</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">2</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Бан</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Люди, заключившие пакт с Орионом, восемью глазами грустной богини. У модераторов три привилегии: <b>Тишина</b> (микрофон цели заглушается на 30 минут), <b>Заморозка</b> (аватар стоит на месте 10 минут) и <b>Пинок</b> (цель удаляется с сервера и получает временный бан на 1 час; каждый следующий пинок удваивает срок). Модераторов видно по фиолетовому гало над головой; лишённые привилегий получают вместо него Джинкса — мелкого фиолетового бесёнка, который прячется в тени и умеет только пищать своё имя.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">PvP-игрок (PvPer) &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">PvP-ИГРОК <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">3d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">10</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Аспект</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">2</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Знак призыва</td></tr>
+</table>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">САГА / ПРИНЦ САГ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">САГА <span class="cnt">d10</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">2d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">5</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Гипноз</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">8</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<table class="stat">
+<tr><th colspan="2">ПРИНЦ САГ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">2d10x5</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">12</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Терон</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">8</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Кость отдыха</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Представь кошку, стоящую на задних лапах с вытянутым торсом. В плащах, глаза светятся. <b>Гипноз</b> — цель очарована сагой. Принцы саг приходят из грозовых туч, это посланники самой Кошачьей королевы. <b>Терон</b> — может призвать Терона (большого лигра), сражающегося 3d6.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ПУГАЛА &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ПУГАЛА <span class="cnt">2d10</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d4</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">2</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Хлоп</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">10</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Маленькие пухлые вороны, взрывающиеся при атаке. <b>Хлоп</b> — если уничтожены в ближнем бою, бросай их кость как урон от взрыва.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">СКЕЛЕТЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">СКЕЛЕТЫ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d4</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">2</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Сборка</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">10</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Костяные парни. Остатки старых NPC и заброшенных аккаунтов. <b>Сборка</b> — скелет соберётся заново через день, если не уничтожить его солнечным оружием.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ТЕНЕВЫЕ СКЕЛЕТЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ТЕНЕВЫЕ СКЕЛЕТЫ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">3d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">3</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">10</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Режущий, колющий, теневой</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Дробящий, солнечный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Шипы</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">1</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Теневая фольга</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Только самые старые аккаунты при забвении создают теневых скелетов. <b>Шипы</b> — ты получаешь 1 урон по Sync, когда бросаешь состязание против теневого скелета: он полон колючих роз.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ЗМЕИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ЗМЕИ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d10</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">2</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">10</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Магия</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Поглощение</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">5</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Драконий материал</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Большие змеи. Ты о них слышал. <b>Поглощение</b> — змеи поглощают заклинания, сотворённые в бою, получая дополнительную d10 к следующему состязанию или броску урона. Змея Хавгана начинает с 5d10.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ПАУКИ / ПАУЧИЙ ЖРЕЦ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ПАУКИ <span class="cnt">d20</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d4</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">20</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Паутина</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">12</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<table class="stat">
+<tr><th colspan="2">ПАУЧИЙ ЖРЕЦ <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d10</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">5</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">6</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Призыв</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">12</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Пауки дружелюбны, если их не атаковать: переключение «арахнофобии» в меню помощи заменяет их на собак. <b>Паутина</b> — цель опутана и получает статус «Паралич». Жрецы — звероликие, ходящие на двух пальцах в ужасных рясах, вечно ищущие своего бога. <b>Призыв</b> — в конце раунда каждый жрец призывает паука.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ВОРСЫ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ВОРСЫ <span class="cnt">d4</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">4d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">4</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">8</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">Солнечный</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">--</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Проглотить</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">5</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Отделённые рты, у каждого свои сгенерированные губы и зубы. <b>Проглотить</b> — цель проглочена и получает статус «Захват».</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">СТЕНА ПЛОТИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">СТЕНА ПЛОТИ <span class="cnt">1</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d20</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">5</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">12</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Колющий, режущий</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Везде</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">2</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Красно-розовая масса плоти, покрытая глазами, руками и ртами. <b>Везде</b> — в бою стена плоти считается находящейся в пределах досягаемости всего.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ВОЛКИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ВОЛКИ <span class="cnt">d6</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d8</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">1*</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">8</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Стайная тактика</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">8</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Модные материалы</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Древние существа, знающие человеческий язык. <b>Стайная тактика</b> — бонус волка равен числу присутствующих волков.</p>
+</div>
+</div>
+<div class="win statwin">
+<div class="bar">ЗОМБИ &nbsp; [ _ ][ □ ][ × ]</div>
+<div class="body">
+<table class="stat">
+<tr><th colspan="2">ЗОМБИ <span class="cnt">d20</span></th></tr>
+<tr><td class="k">КОСТИ</td><td class="v">d6</td></tr>
+<tr><td class="k">БОНУС</td><td class="v">--</td></tr>
+<tr><td class="k">ИНИЦИАТИВА</td><td class="v">2</td></tr>
+<tr><td class="k">ИММУНИТЕТ</td><td class="v">--</td></tr>
+<tr><td class="k">СЛАБОСТЬ</td><td class="v">Огнестрельный</td></tr>
+<tr><td class="k">ОСОБОЕ</td><td class="v">Притяжение</td></tr>
+<tr><td class="k">МОРАЛЬ</td><td class="v">1</td></tr>
+<tr><td class="k">ДРОП</td><td class="v">Стандарт</td></tr>
+</table>
+<p class="small" style="margin-top:3pt;">Разлагающаяся нежить. Появляется всякий раз, когда игрока вынуждают респауниться. <b>Притяжение</b> — в конце каждого раунда в бой входят ещё d4 зомби.</p>
+</div>
+</div>
+<!-- ====================== SERVER: ИССЛЕДОВАНИЕ ====================== -->

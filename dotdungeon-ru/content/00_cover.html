@@ -1,0 +1,91 @@
+<!-- ====================== ОБЛОЖКА ====================== -->
+<pdf:nexttemplate name="cover"/>
+<table style="width:100%; margin-bottom:5pt;"><tr>
+<td style="background-color:#111111; color:#ffffff; font-family:Mono; font-weight:bold; font-size:7.4pt; padding:2.5pt 5pt; border:0.8pt solid #111111;">
+DOTDUNGEON.EXE — .dungeon: рус. изд.</td>
+<td style="background-color:#111111; color:#ffffff; font-family:Mono; font-weight:bold; font-size:7.4pt; padding:2.5pt 5pt; border:0.8pt solid #111111; text-align:right; width:30%;">
+[ _ ][ □ ][ × ]</td>
+</tr></table>
+<div class="title-cover">
+<img src="img/cover.jpg" style="width:8.3cm;" />
+</div>
+<p class="center mono" style="font-size:6.6pt; color:#555555; margin-top:3pt;">.dungeon // руководство · рус. изд. · стр. 1</p>
+
+<!-- ====================== ТИТУЛЬНАЯ СТРАНИЦА ====================== -->
+<pdf:nextpage name="cover"/>
+<div style="height:70pt;"></div>
+<div class="title-cover">
+<table style="width:100%; margin-bottom:8pt;"><tr>
+<td style="background-color:#111111; color:#ffffff; font-family:Mono; font-weight:bold; font-size:7.4pt; padding:2.5pt 5pt;">
+DOTDUNGEON.EXE — .dungeon: русское издание</td>
+<td style="background-color:#111111; color:#ffffff; font-family:Mono; font-weight:bold; font-size:7.4pt; padding:2.5pt 5pt; text-align:right; width:30%;">
+[ _ ][ □ ][ × ]</td>
+</tr></table>
+
+<div class="rule"></div>
+<div class="title-big" style="font-size:40pt;">.dungeon</div>
+<div class="title-sub">Настольная ролевая игра о умирающем MMO,<br/>которое цепляется за жизнь на тайных серверах</div>
+<div class="rule"></div>
+
+<table class="t compact" style="margin-top:6pt; text-align:left;">
+<tr><th style="width:34%; text-align:left;">АВТОР ОРИГИНАЛА</th><td style="text-align:left;">Snow</td></tr>
+<tr class="alt"><th>ХУДОЖНИК</th><td>Charlotte (оригинальные иллюстрации)</td></tr>
+<tr><th>ДОП. ИЛЛЮСТРАЦИИ</th><td>Snow (стр. 13, 35, 75 ориг.), David with His Sword, Zach Hazard, Aekashics, Tyler Warren</td></tr>
+<tr class="alt"><th>РЕДАКЦИЯ ОРИГИНАЛА</th><td>Vi Huntsman</td></tr>
+<tr><th>ПЕРЕВОД И ВЁРСТКА</th><td>Русское издание, оформление в стиле компьютерной документации</td></tr>
+</table>
+<div class="rule-thin"></div>
+<div class="mono" style="font-size:6.8pt; color:#555555;">.dungeon@annwn:~$ ./dotdungeon --lang ru --doc-style</div>
+</div>
+
+<pdf:nextpage name="main"/>
+
+<!-- ====================== ВЫХОДНЫЕ ДАННЫЕ ====================== -->
+<h1>ВЫХОДНЫЕ ДАННЫЕ</h1>
+<div class="man-head">DOTDUNGEON(1)&nbsp;&nbsp;&nbsp;&nbsp;Настольные ролевые игры&nbsp;&nbsp;&nbsp;&nbsp;DOTDUNGEON(1)</div>
+<table class="t">
+<tr><th style="width:26%;">ИМЯ</th><td>.dungeon — настольная ролевая игра</td></tr>
+<tr class="alt"><th>АВТОР</th><td>Snow</td></tr>
+<tr><th>ХУДОЖНИК</th><td>Charlotte; дополнительные иллюстрации: Snow, David with His Sword, Zach Hazard, Aekashics, Tyler Warren</td></tr>
+<tr class="alt"><th>РЕДАКТОР ПРЕДЫДУЩЕГО ИЗДАНИЯ</th><td>Vi Huntsman</td></tr>
+<tr><th>БЛАГОДАРНОСТИ</th><td>Monte Cook Games и их чек-лист «Consent-In-Gaming»</td></tr>
+<tr class="alt"><th>ЯЗЫК</th><td>русский (перевод англоязычного оригинала)</td></tr>
+<tr><th>ЖАНР</th><td>настольная ролевая игра, «игра внутри игры», слоистое медиа</td></tr>
+</table>
+
+<div class="win">
+  <div class="bar">README.TXT &nbsp; [ _ ][ □ ][ × ]</div>
+  <div class="body">
+  <p>Это неофициальный русский перевод книги <b>.dungeon</b>. Текст, таблицы и правила переведены полностью; иллюстрации взяты из оригинального издания. Оформление стилизовано под компьютерную документацию эпохи мёртвого MMO: окна, терминал, служебные метки и моноширинные заголовки.</p>
+  <p>Имена собственные внутри игрового мира (Аннуин, Хавторн, Аравн, Хавган, Абраэльская академия и т. д.) переданы кириллицей. Игровые термины, которые в русском сообществе принято оставлять как есть, даны в оригинале: <b>Sync</b>, <b>Bytes</b>, <b>PUG</b>, <b>RNG</b>, <b>фольга (foil)</b>, <b>аспект</b>.</p>
+  </div>
+</div>
+
+<h2>КАК ЧИТАТЬ ЭТУ КНИГУ</h2>
+<div class="term">
+<span class="p">.dungeon@annwn:~$</span> <span class="o">man .dungeon</span><br/>
+<span class="p">DOTDUNGEON(1)</span> &nbsp; Руководство по настольной ролевой игре<br/><br/>
+<span class="p">РАЗДЕЛЫ:</span> INTRO · ANNWN · RULES · AVATAR · GEAR · MAGIC · TRAVEL · MOBS · SERVER · PUGS
+</div>
+<p>Книга повторяет структуру оригинала. Вверху каждой страницы — название текущего раздела, внизу — номер страницы. Таблицы оформлены как экраны старых программ, важные предупреждения — как системные сообщения, а примеры — как вывод терминала.</p>
+
+<table class="t compact">
+<tr><th>РАЗДЕЛ</th><th>ЧТО ВНУТРИ</th></tr>
+<tr><td class="b">INTRO</td><td>Что такое .dungeon, анкета игрока, меню помощи, глоссарий, правила форума, история игры и мифология Аннуин.</td></tr>
+<tr class="alt"><td class="b">RULES</td><td>Как играть: состязания, Sync, кости, роли, аспекты, навыки, сложности.</td></tr>
+<tr><td class="b">AVATAR</td><td>Создание аватара: эстетика, ник, работа, статы, респауны.</td></tr>
+<tr class="alt"><td class="b">GEAR</td><td>Снаряжение, оружие, броня, магазин, питомцы, транспорт, легендарные предметы.</td></tr>
+<tr><td class="b">MAGIC</td><td>Теневая магия, ручные знаки, список заклинаний.</td></tr>
+<tr class="alt"><td class="b">TRAVEL</td><td>Гексы, случайные встречи, погода, генераторы подземелий и местности.</td></tr>
+<tr><td class="b">MOBS</td><td>Бестиарий: стат-блоки, нотация костей, все твари Аннуин.</td></tr>
+<tr class="alt"><td class="b">SERVER</td><td>Исследование, бой, статусы, поселения, NPC, гильдии, обучающее подземелье и город, «Система» для соло-игры.</td></tr>
+<tr><td class="b">PUGS</td><td>Игроки-незнакомцы (PUG): таблицы характеров, скрытые мотивы, вопросы и задания.</td></tr>
+<tr class="alt"><td class="b">EXAMPLES</td><td>Пример сервера: 416 гексов с заметками игрока и карта.</td></tr>
+</table>
+
+<div class="note">
+<span class="lbl">// ПРИМЕЧАНИЕ</span>
+<p style="margin-top:2pt;">Оригинал использует «он» для Аннуин в одних местах и «она» в других. В переводе Аннуин везде — «она» (так её называют «грустной богиней» в оригинальном тексте).</p>
+</div>
+
+<div class="man-foot">DOTDUNGEON(1)&nbsp;&nbsp;&nbsp;&nbsp;Русское издание&nbsp;&nbsp;&nbsp;&nbsp;DOTDUNGEON(1)</div>

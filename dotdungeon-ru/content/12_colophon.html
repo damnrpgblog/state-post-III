@@ -1,0 +1,72 @@
+<!-- ====================== ПРИЛОЖЕНИЕ: ЛИСТ ПЕРСОНАЖА ====================== -->
+<div class="pagebreak"></div>
+<h1>APPENDIX // ЛИСТ ПЕРСОНАЖА</h1>
+
+<p>Лист персонажа из оригинала (две копии на листе). Подписи на нём оставлены на английском, как в файле-оригинале; перевод полей — в таблице ниже.</p>
+
+<div class="fig"><img src="img/char_sheet.png" style="width:9.9cm;"/><div class="cap">CHAR_SHEET.PNG — лист персонажа .dungeon</div></div>
+
+<table class="t dense">
+<tr><th style="width:34%;">ПОЛЕ</th><th>ПЕРЕВОД</th></tr>
+<tr><td class="b">NAME</td><td>Имя аватара</td></tr>
+<tr class="alt"><td class="b">USERNAME</td><td>Ник игрока (screen name)</td></tr>
+<tr><td class="b">PRONOUNS</td><td>Местоимения</td></tr>
+<tr class="alt"><td class="b">JOB</td><td>Работа (IRL)</td></tr>
+<tr><td class="b">AESTHETICS</td><td>Эстетика</td></tr>
+<tr class="alt"><td class="b">AVATAR</td><td>Портрет аватара</td></tr>
+<tr><td class="b">BUILD / META / PRESENCE / HANDS</td><td>Статы: Сборка / Мета / Присутствие / Руки</td></tr>
+<tr class="alt"><td class="b">TILT / RNG / SYNC</td><td>Наклон / ГСЧ / Sync (шкала 100–000)</td></tr>
+<tr><td class="b">RESPAWNS</td><td>Респауны (4 клетки)</td></tr>
+<tr class="alt"><td class="b">SKILLS</td><td>Навыки: Defend, Magic, Melee, Platforming, Strength, Alchemy, Arcanum, Dreams, Lore, Navigation, Animal Handling, Perception, Sneak, Speech, Vibes, Accuracy, Crafting, Engineering, Explosives, Piloting — с клетками +2 (обучение) и +4 (мастерство)</td></tr>
+<tr><td class="b">ROLES</td><td>Роли (4 клетки)</td></tr>
+<tr class="alt"><td class="b">ASPECT</td><td>Аспект: Alchemist, Beast, Berserker, Knight, Magus, Merchant</td></tr>
+<tr><td class="b">RESOURCES</td><td>Ресурсы: Supplies, Materials, Quivers, Mags, Cells</td></tr>
+<tr class="alt"><td class="b">BYTES</td><td>Bytes</td></tr>
+<tr><td class="b">BACKPACK // INFORMATION</td><td>Рюкзак // информация</td></tr>
+</table>
+
+<!-- ====================== КОЛОФОН ====================== -->
+<div class="pagebreak"></div>
+<h1>COLOPHON // ВЫХОДНЫЕ СВЕДЕНИЯ</h1>
+
+<div class="man-head">DOTDUNGEON(1)&nbsp;&nbsp;&nbsp;&nbsp;Выходные сведения&nbsp;&nbsp;&nbsp;&nbsp;DOTDUNGEON(1)</div>
+
+<table class="t">
+<tr><th style="width:28%;">ОРИГИНАЛ</th><td><b>.dungeon</b> — настольная ролевая игра о умирающем MMO. Автор — Snow; оригинальные иллюстрации — Charlotte; редакция предыдущего издания — Vi Huntsman; дополнительные иллюстрации — Snow, David with His Sword, Zach Hazard, Aekashics, Tyler Warren.</td></tr>
+<tr class="alt"><th>РУССКОЕ ИЗДАНИЕ</th><td>Неофициальный перевод на русский язык. Текст, таблицы, стат-блоки и справочные материалы переведены полностью. Оформление стилизовано под компьютерную документацию: системные окна, терминал, справочные страницы <span class="mono">man</span>, моноширинные заголовки и колонтитулы.</td></tr>
+<tr><th>СТРУКТУРА</th><td>Книга повторяет структуру оригинала: INTRO · ANNWN · RULES · AVATAR · GEAR · MAGIC · TRAVEL · MOBS · SERVER · PUGS · EXAMPLES, а также приложения «Система», «Карта сервера», «Пример сервера» и «Лист персонажа».</td></tr>
+<tr class="alt"><th>ИЛЛЮСТРАЦИИ</th><td>Иллюстрации и карты взяты из оригинального издания без изменений.</td></tr>
+<tr><th>ТЕРМИНЫ</th><td>Игровые термины, принятые в русском сообществе, оставлены в оригинале: <b>Sync</b>, <b>Bytes</b>, <b>PUG</b>, <b>RNG</b>, <b>фольга (foil)</b>, <b>аспект</b>. Названия разделов даны по-английски, как в оригинале, с русским продолжением после «//».</td></tr>
+<tr class="alt"><th>КАК СОБРАТЬ КНИГУ</th><td>Исходники вёрстки — HTML-файлы в каталоге <span class="mono">content/</span> и таблица стилей <span class="mono">style.css</span>. Сборка: <span class="mono">python3 build.py</span> (нужен пакет <span class="mono">xhtml2pdf</span>). Шрифты — DejaVu Sans и DejaVu Sans Mono.</td></tr>
+</table>
+
+<div class="code" style="margin-top:6pt;">
+.dungeon@annwn:~$ ls -la /usr/share/doc/dotdungeon/<br/>
+total 9<br/>
+-rw-r--r--  intro.html&nbsp;&nbsp;&nbsp;&nbsp;rules.html&nbsp;&nbsp;&nbsp;&nbsp;avatar.html<br/>
+-rw-r--r--  gear.html&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;magic.html&nbsp;&nbsp;&nbsp;&nbsp;travel.html<br/>
+-rw-r--r--  mobs.html&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;server.html&nbsp;&nbsp;&nbsp;pugs.html<br/>
+-rw-r--r--  examples.html&nbsp;system.html&nbsp;&nbsp;&nbsp;char_sheet.png<br/>
+.dungeon@annwn:~$ <br/>
+</div>
+
+<div class="note">
+<span class="lbl">// ЛИЦЕНЗИЯ И БЛАГОДАРНОСТИ</span>
+<p style="margin-top:2pt;">Особая благодарность Monte Cook Games за чек-лист «Consent-In-Gaming», использованный в оригинале. Русское издание — фанатский перевод; права на оригинальный текст и иллюстрации принадлежат их авторам.</p>
+</div>
+
+<div class="rule"></div>
+<p class="center mono" style="font-size:7pt; color:#333333;">.dungeon // русское издание · руководство в стиле компьютерной документации<br/>стр. <span class="mono">dotDungeon_ru.pdf</span> · собрано из HTML-исходников</p>
+<div class="rule"></div>
+
+<!-- ====================== ЗАДНЯЯ ОБЛОЖКА ====================== -->
+<pdf:nextpage name="cover"/>
+<div class="title-cover">
+<div class="rule"></div>
+<div class="title-big">.dungeon</div>
+<div class="title-sub">руководство по настольной ролевой игре<br/>о мёртвом MMO</div>
+<div class="rule"></div>
+<img src="img/backcover.jpg" style="width:10.6cm; margin-top:6pt;" />
+<div class="rule" style="margin-top:8pt;"></div>
+<div class="mono" style="font-size:7pt; color:#333333;">DOTDUNGEON.EXE — .dungeon: русское издание<br/>[ _ ][ □ ][ × ]</div>
+</div>
